@@ -36,7 +36,7 @@ make meaningful technical contributions.
 **Core Focus Areas**
 - Scripting Language: Python,
 - Platform: DevOps, AWS, Cloud, Azure, Docker, Kubernetes,
-- Database Management System: Mongo DB,
+- Database Management System: Mongo DB, SQL
 
 ---
 
